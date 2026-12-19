@@ -193,7 +193,14 @@ textarea{min-height:120px;resize:vertical}
 .form-msg.ok{background:#EEF6EF;color:#2F6B3A;padding:14px 16px}
 .form-msg.err{background:#FBECEC;color:#9B2C2C;padding:14px 16px}
 .hp{position:absolute;left:-9999px}
-.gcal-frame{width:100%;height:720px;border:0;border-radius:20px;box-shadow:var(--shadow);background:#fff}
+.gcal-wrap{background:linear-gradient(165deg,var(--blush),var(--cream));border-radius:28px;padding:30px;box-shadow:var(--shadow);border:1px solid rgba(199,132,122,.18)}
+.gcal-steps{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-bottom:22px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--mocha-2)}
+.gcal-steps b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--rg);color:#fff;margin-right:6px;font-size:.75rem;letter-spacing:0}
+.gcal-frame{width:100%;height:760px;border:0;border-radius:20px;background:#fff;display:block}
+.gcal-alt{text-align:center;margin:20px 0 0;color:var(--muted);font-size:.9rem}
+.gcal-alt .btn{padding:.7em 1.4em}
+.gcal-tip{text-align:center;margin:12px 0 0;color:var(--muted);font-size:.85rem}
+@media (max-width:640px){.gcal-wrap{padding:14px}.gcal-frame{height:900px}}
 
 /* Contact */
 .contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
@@ -410,7 +417,8 @@ const CONFIG = {
   // Pega aquí el enlace de la "Agenda de citas" de Google Calendar
   // (Google Calendar → Crear → Agenda de citas → Abrir página de reservas → copiar enlace).
   // Mientras esté vacío, la página usa el calendario propio y envía la solicitud al correo.
-  googleBookingUrl: "",
+  googleBookingUrl: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1TvQhcwwo6NgSHFbS3IBjKh8u7vwQrbpB4w2QZcNB_x316bI0zmtP81ecUexts_H4J7SNmP_Ch?gv=true",
+  googleBookingShort: "https://calendar.app.google/uNZ7LZtx3Mx1jgsK8",
   discount: 0.15,
   openHour: 8, closeHour: 21, slotMinutes: 60
 };
@@ -521,7 +529,15 @@ const allServices = SERVICES.flatMap(s => s.items.map(i => `${s.title} · ${i[0]
 let preselect = "";
 
 if (CONFIG.googleBookingUrl) {
-  root.innerHTML = `<iframe class="gcal-frame" src="${CONFIG.googleBookingUrl}" title="Agenda de citas Clau Beauty Studio"></iframe>`;
+  root.innerHTML = `
+    <div class="gcal-wrap reveal">
+      <div class="gcal-steps">
+        <span><b>1</b> Elige el día</span><span><b>2</b> Elige la hora</span><span><b>3</b> Escribe tus datos</span><span><b>✓</b> Recibe tu confirmación</span>
+      </div>
+      <iframe class="gcal-frame" src="${CONFIG.googleBookingUrl}" title="Agenda de citas Clau Beauty Studio" loading="lazy"></iframe>
+      <p class="gcal-alt">¿No ves el calendario? <a href="${CONFIG.googleBookingShort}" target="_blank" rel="noopener" class="btn btn-line" style="margin-left:8px">Abrir agenda ↗</a></p>
+      <p class="gcal-tip">💡 Al reservar, escribe en las notas el servicio o paquete que deseas (por ejemplo: <em>Paquete Novia de Ensueño</em>).</p>
+    </div>`;
 } else {
   root.innerHTML = `
   <div class="book-box reveal">
