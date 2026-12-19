@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clau Beauty Studio · Glam &amp; Spa · Villavicencio</title>
+<meta name="description" content="Clau Beauty Studio en Unicentro Villavicencio: maquillaje, uñas, cabello, cejas, pestañas pelo a pelo, faciales y spa. Paquetes para bodas, grados, aniversarios y sesiones de fotos. 15% de descuento de apertura.">
+<meta property="og:title" content="Clau Beauty Studio · Glam & Spa">
+<meta property="og:description" content="Glam por fuera, paz por dentro. Agenda tu cita en Unicentro Villavicencio — 15% OFF de apertura.">
+<meta property="og:image" content="img/logo-perfil.png">
+<meta name="theme-color" content="#F4E6DD">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FBF6F2; --blush:#F4E6DD; --blush-2:#EED5C8; --rose:#C7847A; --rose-d:#9E5A63;
+  --mocha:#3A2A2C; --mocha-2:#5B4446; --muted:#8A6A66; --white:#fff;
+  --rg:linear-gradient(120deg,#9E5A63 0%,#D9A08B 35%,#F3CDBB 55%,#C7847A 80%,#A8646B 100%);
+  --serif:'Playfair Display',Georgia,serif; --sans:'Montserrat','Segoe UI',sans-serif; --script:'Great Vibes',cursive;
+  --shadow:0 18px 50px rgba(58,42,44,.10); --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--mocha);background:var(--cream);line-height:1.65;font-weight:400;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,92%);margin:auto}
+.rg-text{background:var(--rg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-size:.74rem;letter-spacing:.38em;text-transform:uppercase;color:var(--rose-d);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0}
+h2{font-size:clamp(2rem,4.2vw,3.1rem)}
+.script{font-family:var(--script);font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:1em 2.1em;border-radius:999px;font-family:var(--sans);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;text-decoration:none;cursor:pointer;border:0;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-rg{background:var(--rg);background-size:180% 180%;color:#fff;box-shadow:0 10px 30px rgba(158,90,99,.35)}
+.btn-rg:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(158,90,99,.45);background-position:100% 0}
+.btn-line{border:1.5px solid var(--rose);color:var(--rose-d);background:transparent}
+.btn-line:hover{background:var(--rose);color:#fff}
+section{padding:110px 0;position:relative}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 60px}
+.sec-head p{color:var(--muted);margin:.8em 0 0}
+.divider{display:flex;align-items:center;justify-content:center;gap:14px;margin:18px auto 0}
+.divider span{width:70px;height:1px;background:var(--rose)}
+.divider i{width:8px;height:8px;transform:rotate(45deg);background:var(--rg)}
+
+/* Banner apertura */
+.promo{background:var(--mocha);color:#F3CDBB;text-align:center;font-size:.74rem;letter-spacing:.25em;text-transform:uppercase;padding:.75em 1em;font-weight:500}
+.promo b{color:#fff;font-weight:600}
+
+/* Nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(251,246,242,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(199,132,122,.18)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:46px;height:46px;border-radius:50%}
+.brand b{font-family:var(--serif);font-weight:500;font-size:1.35rem;letter-spacing:.18em}
+.brand small{display:block;font-size:.58rem;letter-spacing:.35em;color:var(--rose-d);margin-top:-2px}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;position:relative}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--rose);transition:width .3s}
+.nav ul a:hover::after{width:100%}
+.menu-btn{display:none;background:none;border:0;font-size:1.6rem;color:var(--mocha);cursor:pointer}
+
+/* Hero */
+.hero{padding:70px 0 120px;overflow:hidden;background:
+  radial-gradient(900px 500px at 85% 10%,rgba(243,205,187,.55),transparent 60%),
+  radial-gradient(700px 500px at 0% 100%,rgba(238,213,200,.7),transparent 60%),var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.4rem);letter-spacing:.02em}
+.hero h1 .script{display:block;font-size:.62em;color:var(--rose-d);margin-bottom:-.15em}
+.hero .slogan{font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,2.2vw,1.6rem);color:var(--mocha-2);margin:18px 0 10px}
+.hero p.lead{color:var(--muted);max-width:520px}
+.hero .ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:.55em 1.2em .55em .6em;box-shadow:var(--shadow);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:26px}
+.hero-badge em{font-style:normal;background:var(--rg);color:#fff;border-radius:999px;padding:.35em .9em;font-weight:600}
+.hero-art{position:relative;display:grid;place-items:center}
+.hero-art .ring{position:absolute;inset:-6%;border-radius:50%;border:1px solid rgba(199,132,122,.35)}
+.hero-art .ring.r2{inset:4%;border-style:dashed;animation:spin 60s linear infinite}
+.hero-art img{width:100%;max-width:430px;border-radius:50%;box-shadow:0 40px 80px rgba(158,90,99,.25)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sparkle{position:absolute;width:26px;height:26px;background:var(--rg);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.1)}}
+
+/* Strip */
+.strip{background:var(--mocha);color:#F3CDBB;padding:22px 0;overflow:hidden;white-space:nowrap}
+.strip div{display:inline-block;animation:marquee 32s linear infinite;font-family:var(--serif);font-style:italic;font-size:1.25rem}
+.strip span{margin:0 28px;color:var(--rose)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* About */
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.photo-frame{position:relative}
+.photo-frame::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1.5px solid var(--rose);border-radius:220px 220px var(--radius) var(--radius)}
+.photo{position:relative;aspect-ratio:4/5;border-radius:220px 220px var(--radius) var(--radius);overflow:hidden;background:linear-gradient(160deg,var(--blush),var(--blush-2));box-shadow:var(--shadow);display:grid;place-items:center}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .ph{text-align:center;color:var(--rose-d);padding:20px}
+.photo .ph .script{font-size:5rem;line-height:1}
+.photo .ph small{display:block;letter-spacing:.3em;font-size:.65rem;text-transform:uppercase;margin-top:10px}
+.about h2 .script{font-size:1.3em;color:var(--rose-d)}
+.about p{color:var(--mocha-2)}
+.signature{font-family:var(--script);font-size:2.6rem;color:var(--rose-d);margin-top:10px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.values div{background:#fff;border-radius:16px;padding:18px;text-align:center;box-shadow:0 8px 24px rgba(58,42,44,.06)}
+.values b{display:block;font-family:var(--serif);font-size:1.05rem;font-weight:500}
+.values small{color:var(--muted);font-size:.78rem}
+
+/* Services */
+.services{background:#fff}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:44px}
+.tab{border:1.5px solid var(--blush-2);background:var(--cream);border-radius:999px;padding:.75em 1.5em;font-family:var(--sans);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--mocha-2);cursor:pointer;transition:.25s}
+.tab:hover{border-color:var(--rose)}
+.tab.active{background:var(--rg);color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(158,90,99,.3)}
+.svc-panel{display:none;animation:fade .5s}
+.svc-panel.active{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.svc-intro{background:linear-gradient(160deg,var(--blush),var(--cream));border-radius:var(--radius);padding:40px;position:sticky;top:110px}
+.svc-intro .ico{font-size:2.4rem}
+.svc-intro h3{font-size:2rem;margin:10px 0}
+.svc-intro p{color:var(--muted);margin:0}
+.price-list{list-style:none;margin:0;padding:0}
+.price-list li{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:20px 4px;border-bottom:1px dashed rgba(199,132,122,.4)}
+.price-list b{font-family:var(--serif);font-weight:500;font-size:1.15rem}
+.price-list small{grid-column:1;color:var(--muted);font-size:.85rem}
+.price{grid-row:1/3;grid-column:2;text-align:right;align-self:center}
+.price s{display:block;color:#B79C97;font-size:.82rem}
+.price strong{font-family:var(--serif);font-size:1.35rem;font-weight:600}
+.price em{display:block;font-style:normal;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-d)}
+.note{text-align:center;color:var(--muted);font-size:.82rem;margin-top:34px}
+
+/* Packages */
+.packages{background:
+  radial-gradient(800px 400px at 50% 0%,rgba(243,205,187,.5),transparent 70%),var(--cream)}
+.pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.pk{background:#fff;border-radius:var(--radius);padding:38px 32px;box-shadow:var(--shadow);position:relative;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s;border:1px solid rgba(199,132,122,.15)}
+.pk:hover{transform:translateY(-8px);box-shadow:0 30px 60px rgba(158,90,99,.18)}
+.pk.star{background:linear-gradient(170deg,var(--mocha),#563C3F);color:#F8E9E1}
+.pk.star .pk-for,.pk.star li{color:#E9CFC4}
+.pk .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--rg);color:#fff;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;padding:.55em 1.3em;border-radius:999px;font-weight:600;white-space:nowrap}
+.pk .emoji{font-size:2rem}
+.pk h3{font-size:1.75rem;margin:8px 0 4px}
+.pk-for{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-d);font-weight:600}
+.pk p.desc{font-family:var(--serif);font-style:italic;color:var(--muted);margin:14px 0}
+.pk.star p.desc{color:#E9CFC4}
+.pk ul{list-style:none;padding:0;margin:0 0 24px;flex:1}
+.pk li{padding:7px 0 7px 26px;position:relative;font-size:.9rem;color:var(--mocha-2)}
+.pk li::before{content:"✦";position:absolute;left:0;top:7px;color:var(--rose);font-size:.85rem}
+.pk-price{border-top:1px solid rgba(199,132,122,.3);padding-top:18px;margin-bottom:20px}
+.pk-price s{color:#B79C97;font-size:.85rem}
+.pk-price strong{display:block;font-family:var(--serif);font-size:2.1rem;font-weight:600}
+.pk-price small{font-size:.72rem;letter-spacing:.12em;color:var(--rose-d);text-transform:uppercase;font-weight:600}
+.pk.star .pk-price small{color:#F3CDBB}
+.pk .btn{justify-content:center}
+
+/* Booking */
+.booking{background:#fff}
+.book-box{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(199,132,122,.18)}
+.book-side{background:linear-gradient(165deg,var(--blush),var(--cream));padding:40px}
+.book-form{padding:40px;background:#fff}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.cal-head h3{font-size:1.4rem}
+.cal-head button{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--rose);background:#fff;color:var(--rose-d);cursor:pointer;font-size:1.1rem}
+.cal-head button:disabled{opacity:.3;cursor:default}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.cal .dow{font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);padding:6px 0;font-weight:600}
+.cal button{aspect-ratio:1;border:0;border-radius:50%;background:transparent;font-family:var(--sans);font-size:.92rem;color:var(--mocha);cursor:pointer;transition:.2s}
+.cal button:hover:not(:disabled){background:#fff;box-shadow:0 0 0 1.5px var(--rose) inset}
+.cal button:disabled{color:#CDB8B3;cursor:default;text-decoration:line-through;text-decoration-color:rgba(199,132,122,.4)}
+.cal button.sel{background:var(--rg);color:#fff;box-shadow:0 6px 16px rgba(158,90,99,.35)}
+.cal button.today{font-weight:700}
+.slots-title{margin:26px 0 10px;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--rose-d)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slots button{border:1.5px solid var(--blush-2);background:#fff;border-radius:12px;padding:.6em 0;font-family:var(--sans);font-size:.82rem;cursor:pointer;color:var(--mocha-2);transition:.2s}
+.slots button:hover{border-color:var(--rose)}
+.slots button.sel{background:var(--mocha);color:#fff;border-color:var(--mocha)}
+.slots-empty{grid-column:1/-1;color:var(--muted);font-size:.88rem;font-style:italic}
+.hours{margin-top:22px;font-size:.8rem;color:var(--muted)}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mocha-2);margin:16px 0 6px}
+input,select,textarea{width:100%;border:1.5px solid var(--blush-2);border-radius:14px;padding:.9em 1em;font-family:var(--sans);font-size:.92rem;color:var(--mocha);background:var(--cream);transition:.2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rose);background:#fff;box-shadow:0 0 0 4px rgba(199,132,122,.12)}
+textarea{min-height:120px;resize:vertical}
+.chosen{background:var(--cream);border-radius:14px;padding:14px 16px;margin-top:6px;font-size:.9rem;border:1px dashed var(--rose)}
+.chosen b{font-family:var(--serif);font-weight:500}
+.form-msg{margin-top:16px;font-size:.9rem;border-radius:12px;padding:0;transition:.3s}
+.form-msg.ok{background:#EEF6EF;color:#2F6B3A;padding:14px 16px}
+.form-msg.err{background:#FBECEC;color:#9B2C2C;padding:14px 16px}
+.hp{position:absolute;left:-9999px}
+.gcal-frame{width:100%;height:720px;border:0;border-radius:20px;box-shadow:var(--shadow);background:#fff}
+
+/* Contact */
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.info-card{background:var(--mocha);color:#F3E3DA;border-radius:var(--radius);padding:44px;position:relative;overflow:hidden}
+.info-card::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;border:1px solid rgba(243,205,187,.25);right:-80px;bottom:-80px}
+.info-card h3{color:#fff;font-size:2rem;margin-bottom:24px}
+.info-item{display:flex;gap:16px;margin:20px 0}
+.info-item .i{width:44px;height:44px;flex:none;border-radius:50%;background:rgba(243,205,187,.14);display:grid;place-items:center;font-size:1.1rem}
+.info-item small{display:block;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:#D9A08B}
+.info-item a{color:#fff;text-decoration:none;word-break:break-all}
+.contact-form{background:#fff;border-radius:var(--radius);padding:44px;box-shadow:var(--shadow)}
+.map{margin-top:24px;border-radius:16px;overflow:hidden;height:220px;border:0;width:100%;filter:sepia(.25) saturate(.8)}
+
+/* Footer */
+footer{background:#2C1F21;color:#CDB3AA;text-align:center;padding:60px 0 30px}
+footer img{width:220px;margin:0 auto 18px;filter:brightness(0) invert(1) sepia(.4) saturate(2) hue-rotate(-20deg) brightness(.95)}
+footer .slogan{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:#F3CDBB}
+footer small{display:block;margin-top:30px;font-size:.72rem;letter-spacing:.12em;opacity:.7}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:980px){
+  .hero .wrap,.about .wrap,.contact .wrap,.book-box{grid-template-columns:1fr}
+  .hero-art{order:-1;max-width:330px;margin:auto}
+  .hero{text-align:center}.hero p.lead{margin:auto}.hero .ctas{justify-content:center}
+  .pk-grid{grid-template-columns:1fr 1fr}
+  .svc-panel.active{grid-template-columns:1fr}
+  .svc-intro{position:static}
+  .nav ul{position:fixed;inset:78px 0 auto 0;background:var(--cream);flex-direction:column;align-items:center;gap:0;max-height:0;overflow:hidden;transition:max-height .4s;box-shadow:0 20px 30px rgba(0,0,0,.06)}
+  .nav ul.open{max-height:420px}
+  .nav ul li{padding:16px 0}
+  .menu-btn{display:block}
+  .about .photo-frame{max-width:380px;margin:auto}
+}
+@media (max-width:640px){
+  section{padding:80px 0}
+  .pk-grid{grid-template-columns:1fr}
+  .values{grid-template-columns:1fr}
+  form .row{grid-template-columns:1fr}
+  .book-side,.book-form,.contact-form,.info-card{padding:28px 22px}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .nav .btn{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="promo">✦ Gran apertura en Unicentro Villavicencio · <b>15% OFF</b> en todos los servicios y paquetes ✦</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#inicio" class="brand"><img src="img/logo-perfil.png" alt="Clau Beauty Studio"><span><b>CLAU</b><small>BEAUTY STUDIO</small></span></a>
+    <nav>
+      <ul id="menu">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#paquetes">Paquetes</a></li>
+        <li><a href="#citas">Citas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a href="#citas" class="btn btn-rg">Reservar</a>
+    <button class="menu-btn" aria-label="Menú" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="hero-badge"><em>Nuevo</em> Gran apertura · 15% OFF</div>
+      <h1><span class="script">Bienvenida a</span>Clau Beauty <span class="rg-text">Studio</span></h1>
+      <p class="slogan">Glam por fuera, paz por dentro</p>
+      <p class="lead">Maquillaje, uñas, cabello, cejas, pestañas pelo a pelo y faciales en un solo lugar. Un espacio pensado para que te consientas, te relajes y salgas sintiéndote la protagonista.</p>
+      <div class="ctas">
+        <a href="#citas" class="btn btn-rg">✦ Agenda tu cita</a>
+        <a href="#paquetes" class="btn btn-line">Ver paquetes</a>
+      </div>
+    </div>
+    <div class="hero-art reveal">
+      <div class="ring"></div><div class="ring r2"></div>
+      <img src="img/logo-perfil.png" alt="Logo Clau Beauty Studio">
+      <i class="sparkle" style="top:6%;right:12%"></i>
+      <i class="sparkle" style="bottom:14%;left:4%;width:18px;height:18px;animation-delay:1s"></i>
+      <i class="sparkle" style="top:40%;right:-2%;width:14px;height:14px;animation-delay:2s"></i>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div>
+  Makeup <span>✦</span> Uñas <span>✦</span> Cepillados <span>✦</span> Pestañas pelo a pelo <span>✦</span> Faciales <span>✦</span> Cejas <span>✦</span> Hidratación capilar <span>✦</span> Bodas <span>✦</span> Grados <span>✦</span>
+  Makeup <span>✦</span> Uñas <span>✦</span> Cepillados <span>✦</span> Pestañas pelo a pelo <span>✦</span> Faciales <span>✦</span> Cejas <span>✦</span> Hidratación capilar <span>✦</span> Bodas <span>✦</span> Grados <span>✦</span>
+</div></div>
+
+<!-- SOBRE MI -->
+<section class="about" id="sobre-mi">
+  <div class="wrap">
+    <div class="photo-frame reveal">
+      <div class="photo">
+        <!-- Para poner su foto: guardarla como img/clau.jpg -->
+        <img src="img/clau.jpg" alt="Clau, fundadora de Clau Beauty Studio" onerror="this.remove()">
+        <div class="ph"><div class="script rg-text">Clau</div><small>Fundadora &amp; Artista de belleza</small></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Sobre mí</span>
+      <h2>Hola, soy <span class="script">Clau</span></h2>
+      <div class="divider" style="justify-content:flex-start"><span></span><i></i><span></span></div>
+      <p>Creé Clau Beauty Studio con un sueño: tener un lugar donde cada mujer se sienta especial desde que entra. Aquí no solo te arreglas, <strong>aquí te consientes</strong>.</p>
+      <p>Me apasiona resaltar la belleza natural de cada clienta: un maquillaje que dure toda la noche, unas uñas impecables, una mirada con pestañas de ensueño o un facial que te devuelva la calma. Cada detalle lo hago con amor, higiene y productos de calidad.</p>
+      <p>Ya sea tu boda, tu grado, un aniversario o tu sesión de fotos, quiero ser parte de tus momentos más importantes.</p>
+      <div class="signature">Con cariño, Clau</div>
+      <div class="values">
+        <div><b>✦ Detalle</b><small>Trabajo personalizado</small></div>
+        <div><b>✦ Higiene</b><small>Herramientas esterilizadas</small></div>
+        <div><b>✦ Calma</b><small>Un espacio para ti</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="services" id="servicios">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Menú de servicios</span>
+      <h2>Servicios &amp; <span class="rg-text">precios</span></h2>
+      <div class="divider"><span></span><i></i><span></span></div>
+      <p>Precios especiales de apertura con <strong>15% de descuento</strong>. Aprovecha antes de que termine la promoción.</p>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div id="panels"></div>
+    <p class="note">Precios en pesos colombianos (COP). El valor final puede variar según el largo del cabello o el diseño elegido.</p>
+  </div>
+</section>
+
+<!-- PAQUETES -->
+<section class="packages" id="paquetes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Experiencias</span>
+      <h2>Paquetes para tus <span class="rg-text">momentos</span></h2>
+      <div class="divider"><span></span><i></i><span></span></div>
+      <p>Todo lo que necesitas para brillar en tu día especial, en un solo paquete y a un precio que te encantará.</p>
+    </div>
+    <div class="pk-grid" id="pk-grid"></div>
+  </div>
+</section>
+
+<!-- CITAS -->
+<section class="booking" id="citas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Reserva</span>
+      <h2>Agenda tu <span class="rg-text">cita</span></h2>
+      <div class="divider"><span></span><i></i><span></span></div>
+      <p>Lunes a sábado · 8:00 a.m. a 9:00 p.m. Elige el día y la hora que prefieras.</p>
+    </div>
+    <div id="booking-root"></div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contact" id="contacto" style="background:var(--cream)">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="info-card">
+        <span class="eyebrow" style="color:#D9A08B">Visítanos</span>
+        <h3>Te esperamos</h3>
+        <div class="info-item"><div class="i">📍</div><div><small>Dirección</small>Centro Comercial Unicentro<br>Villavicencio, Meta</div></div>
+        <div class="info-item"><div class="i">🕗</div><div><small>Horario</small>Lunes a sábado<br>8:00 a.m. – 9:00 p.m.</div></div>
+        <div class="info-item"><div class="i">✉️</div><div><small>Correo</small><a href="mailto:clauglambeautystudio@gmail.com">clauglambeautystudio@gmail.com</a></div></div>
+      </div>
+      <iframe class="map" loading="lazy" title="Mapa Unicentro Villavicencio" src="https://maps.google.com/maps?q=4.14273,-73.63417&z=16&output=embed"></iframe>
+    </div>
+    <div class="contact-form reveal">
+      <span class="eyebrow">Escríbeme</span>
+      <h2 style="font-size:2.2rem;margin-top:6px">Envíame un <span class="rg-text">mensaje</span></h2>
+      <p style="color:var(--muted)">¿Tienes una pregunta, quieres cotizar tu boda o un evento para un grupo? Escríbeme y te respondo pronto.</p>
+      <form id="contact-form">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+        <div class="row">
+          <div><label for="c-name">Nombre</label><input id="c-name" name="Nombre" required></div>
+          <div><label for="c-phone">Celular / WhatsApp</label><input id="c-phone" name="Celular" type="tel" required></div>
+        </div>
+        <label for="c-email">Correo electrónico</label><input id="c-email" name="email" type="email" required>
+        <label for="c-msg">Mensaje</label><textarea id="c-msg" name="Mensaje" required></textarea>
+        <button class="btn btn-rg" type="submit" style="margin-top:20px">✦ Enviar mensaje</button>
+        <div class="form-msg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="img/logo-clau.png" alt="Clau Beauty Studio">
+  <div class="slogan">Glam por fuera, paz por dentro</div>
+  <small>© <span id="yr"></span> Clau Beauty Studio · Glam &amp; Spa · Unicentro Villavicencio</small>
+</footer>
+
+<script>
+/* ============ CONFIGURACIÓN ============ */
+const CONFIG = {
+  email: "clauglambeautystudio@gmail.com",
+  // Pega aquí el enlace de la "Agenda de citas" de Google Calendar
+  // (Google Calendar → Crear → Agenda de citas → Abrir página de reservas → copiar enlace).
+  // Mientras esté vacío, la página usa el calendario propio y envía la solicitud al correo.
+  googleBookingUrl: "",
+  discount: 0.15,
+  openHour: 8, closeHour: 21, slotMinutes: 60
+};
+
+/* ============ SERVICIOS (precio regular de mercado) ============ */
+const SERVICES = [
+  {id:"cabello", tab:"Cabello", ico:"💇‍♀️", title:"Cabello", text:"Cortes, cepillados y tratamientos para un cabello sano, suave y con brillo.",
+   items:[
+    ["Corte de dama","Lavado, corte y secado",40000],
+    ["Cepillado · cabello corto","Lacio, volumen u ondas",30000],
+    ["Cepillado · cabello medio","Lacio, volumen u ondas",40000],
+    ["Cepillado · cabello largo","Lacio, volumen u ondas",50000],
+    ["Hidratación capilar","Tratamiento profundo que repara y devuelve el brillo",70000],
+    ["Hidratación + cepillado","Tratamiento completo con acabado de salón",120000]]},
+  {id:"makeup", tab:"Make-Up", ico:"💄", title:"Make-Up", text:"Maquillaje profesional de larga duración, pensado para fotos y para brillar toda la noche.",
+   items:[
+    ["Maquillaje natural","Para el día a día o una cita especial",70000],
+    ["Maquillaje social","Fiestas, cenas, aniversarios y eventos · incluye pestañas en tira",120000],
+    ["Maquillaje para grados y XV años","Acabado HD resistente a fotos y flash",140000],
+    ["Maquillaje de novia","Incluye prueba previa y pestañas",280000]]},
+  {id:"unas", tab:"Uñas", ico:"💅", title:"Uñas", text:"Manos y pies impecables, con diseños a tu gusto y acabados que duran.",
+   items:[
+    ["Manicure tradicional","Limpieza, cutícula y esmaltado",30000],
+    ["Pedicure tradicional","Limpieza, cutícula, exfoliación y esmaltado",40000],
+    ["Manicure semipermanente","Brillo y duración de hasta 3 semanas",50000],
+    ["Pedicure semipermanente","Brillo y duración de hasta 4 semanas",50000],
+    ["Uñas en polygel","Naturales, livianas y resistentes",110000],
+    ["Uñas acrílicas","Largo y forma a tu elección",120000],
+    ["Retoque de acrílicas","Relleno y esmaltado",80000],
+    ["Diseño y decoración","Piedras, foil, francés, efectos · desde",10000]]},
+  {id:"cejas", tab:"Cejas & Pestañas", ico:"👁️", title:"Cejas & Pestañas", text:"Una mirada que enamora: cejas perfiladas y pestañas pelo a pelo con efecto natural o dramático.",
+   items:[
+    ["Diseño y depilación de cejas","Perfilado según la forma de tu rostro",30000],
+    ["Pestañas pelo a pelo · clásicas","Efecto natural tipo rímel",140000],
+    ["Pestañas pelo a pelo · volumen","Efecto más denso y glamuroso",180000],
+    ["Retoque de pestañas","Entre 2 y 3 semanas",70000]]},
+  {id:"spa", tab:"Spa & Faciales", ico:"🌿", title:"Spa & Faciales", text:"Tu momento de paz: tratamientos faciales que limpian, hidratan y relajan.",
+   items:[
+    ["Hidratación facial","Piel suave, fresca y luminosa",100000],
+    ["Limpieza facial profunda","Extracción de impurezas y puntos negros",120000],
+    ["Facial relajante con mascarilla","Masaje facial y mascarilla nutritiva",140000],
+    ["Facial Glow pre-evento","Piel radiante para tu día especial",160000]]}
+];
+
+/* ============ PAQUETES ============ */
+const PACKAGES = [
+  {name:"Novia de Ensueño", emoji:"👰", for:"Bodas", star:true, tag:"El más deseado",
+   desc:"Para el día más importante de tu vida: radiante desde la piel hasta la punta de los dedos.",
+   inc:["Facial Glow días antes de la boda","Pestañas pelo a pelo clásicas","Manicure y pedicure semipermanente","Prueba de maquillaje + maquillaje de novia","Cepillado o peinado de novia"],
+   sep:730000, reg:620000},
+  {name:"Cortejo Real", emoji:"👑", for:"Damas de honor · mamás de los novios",
+   desc:"Que todo tu cortejo brille contigo. Precio por persona, desde 3 personas.",
+   inc:["Maquillaje social","Cepillado","Pestañas en tira","Atención en grupo el mismo día"],
+   sep:160000, reg:140000, per:"por persona"},
+  {name:"Graduada Glam", emoji:"🎓", for:"Grados · XV años",
+   desc:"Lo lograste y mereces verte increíble en la foto que vas a guardar para siempre.",
+   inc:["Maquillaje HD para grados","Cepillado","Manicure semipermanente","Diseño de cejas"],
+   sep:260000, reg:220000},
+  {name:"Noche de Gala", emoji:"✨", for:"Eventos especiales · fiestas",
+   desc:"Lista en una sola cita para ser el centro de todas las miradas.",
+   inc:["Maquillaje social","Cepillado","Manicure semipermanente","Diseño de cejas"],
+   sep:240000, reg:200000},
+  {name:"Lista para el Flash", emoji:"📸", for:"Sesión de fotos · contenido",
+   desc:"Un look pensado para la cámara: sin brillos indeseados y con una mirada que hipnotiza.",
+   inc:["Maquillaje HD para fotos","Cepillado con ondas o volumen","Pestañas pelo a pelo clásicas","Diseño de cejas"],
+   sep:360000, reg:300000},
+  {name:"Amor de Aniversario", emoji:"💕", for:"Aniversarios · cita romántica",
+   desc:"Primero paz, luego glam: relájate con un facial y sal lista para enamorar otra vez.",
+   inc:["Facial relajante con mascarilla","Maquillaje social","Cepillado","Manicure semipermanente"],
+   sep:350000, reg:280000}
+];
+
+/* ============ RENDER ============ */
+const fmt = n => "$" + n.toLocaleString("es-CO");
+const promo = n => Math.round(n * (1 - CONFIG.discount) / 500) * 500;
+
+const tabs = document.getElementById("tabs"), panels = document.getElementById("panels");
+SERVICES.forEach((s,i) => {
+  const t = document.createElement("button");
+  t.className = "tab" + (i ? "" : " active"); t.textContent = s.ico + "  " + s.tab;
+  t.onclick = () => { document.querySelectorAll(".tab,.svc-panel").forEach(e=>e.classList.remove("active")); t.classList.add("active"); document.getElementById("p-"+s.id).classList.add("active"); };
+  tabs.appendChild(t);
+  const p = document.createElement("div");
+  p.className = "svc-panel" + (i ? "" : " active"); p.id = "p-" + s.id;
+  p.innerHTML = `<div class="svc-intro"><div class="ico">${s.ico}</div><h3>${s.title}</h3><p>${s.text}</p>
+    <a href="#citas" class="btn btn-rg" style="margin-top:24px" data-svc="${s.title}">Reservar</a></div>
+    <ul class="price-list">${s.items.map(([n,d,p])=>`<li><b>${n}</b><small>${d}</small>
+      <div class="price"><s>${fmt(p)}</s><strong>${fmt(promo(p))}</strong><em>Apertura</em></div></li>`).join("")}</ul>`;
+  panels.appendChild(p);
+});
+
+document.getElementById("pk-grid").innerHTML = PACKAGES.map(k => `
+  <article class="pk reveal${k.star?" star":""}">
+    ${k.tag?`<span class="tag">${k.tag}</span>`:""}
+    <div class="emoji">${k.emoji}</div>
+    <h3>${k.name}</h3><div class="pk-for">${k.for}</div>
+    <p class="desc">${k.desc}</p>
+    <ul>${k.inc.map(x=>`<li>${x}</li>`).join("")}</ul>
+    <div class="pk-price"><s>Por separado ${fmt(k.sep)}</s>
+      <strong>${fmt(promo(k.reg))}</strong>
+      <small>Precio de apertura ${k.per?"· "+k.per:""} · ahorras ${fmt(k.sep - promo(k.reg))}</small></div>
+    <a href="#citas" class="btn ${k.star?"btn-rg":"btn-line"}" data-svc="Paquete ${k.name}">Reservar paquete</a>
+  </article>`).join("");
+
+/* ============ CITAS ============ */
+const root = document.getElementById("booking-root");
+const allServices = SERVICES.flatMap(s => s.items.map(i => `${s.title} · ${i[0]}`)).concat(PACKAGES.map(p=>`Paquete ${p.name}`));
+let preselect = "";
+
+if (CONFIG.googleBookingUrl) {
+  root.innerHTML = `<iframe class="gcal-frame" src="${CONFIG.googleBookingUrl}" title="Agenda de citas Clau Beauty Studio"></iframe>`;
+} else {
+  root.innerHTML = `
+  <div class="book-box reveal">
+    <div class="book-side">
+      <div class="cal-head"><button type="button" id="prev" aria-label="Mes anterior">‹</button><h3 id="month"></h3><button type="button" id="next" aria-label="Mes siguiente">›</button></div>
+      <div class="cal" id="cal"></div>
+      <div class="slots-title">Horarios disponibles</div>
+      <div class="slots" id="slots"><span class="slots-empty">Primero elige un día ✦</span></div>
+      <p class="hours">🕗 Lunes a sábado de 8:00 a.m. a 9:00 p.m. · Domingos cerrado</p>
+    </div>
+    <form class="book-form" id="book-form">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+      <span class="eyebrow">Tus datos</span>
+      <label>Tu cita</label>
+      <div class="chosen" id="chosen">Elige un día y una hora en el calendario</div>
+      <label for="b-svc">Servicio o paquete</label>
+      <select id="b-svc" name="Servicio" required><option value="">Selecciona…</option>${allServices.map(s=>`<option>${s}</option>`).join("")}</select>
+      <div class="row">
+        <div><label for="b-name">Nombre</label><input id="b-name" name="Nombre" required></div>
+        <div><label for="b-phone">Celular / WhatsApp</label><input id="b-phone" name="Celular" type="tel" required></div>
+      </div>
+      <label for="b-email">Correo electrónico</label><input id="b-email" name="email" type="email" required>
+      <label for="b-notes">Notas (opcional)</label><textarea id="b-notes" name="Notas" style="min-height:80px" placeholder="Ej.: es para mi boda, somos 3 personas…"></textarea>
+      <button class="btn btn-rg" type="submit" style="margin-top:20px;width:100%;justify-content:center">✦ Solicitar cita</button>
+      <div class="form-msg" role="status"></div>
+    </form>
+  </div>`;
+
+  const today = new Date(); today.setHours(0,0,0,0);
+  const maxDate = new Date(today); maxDate.setDate(maxDate.getDate() + 90);
+  let view = new Date(today.getFullYear(), today.getMonth(), 1), selDate = null, selTime = null;
+  const cal = document.getElementById("cal"), slots = document.getElementById("slots"), chosen = document.getElementById("chosen");
+  const longDate = d => d.toLocaleDateString("es-CO",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  const hh = m => { const h = Math.floor(m/60), mm = String(m%60).padStart(2,"0"); return `${(h%12)||12}:${mm} ${h<12?"a.m.":"p.m."}`; };
+
+  function drawCal(){
+    const ml = view.toLocaleDateString("es-CO",{month:"long",year:"numeric"}); document.getElementById("month").textContent = ml.charAt(0).toUpperCase() + ml.slice(1);
+    document.getElementById("prev").disabled = view <= new Date(today.getFullYear(), today.getMonth(), 1);
+    document.getElementById("next").disabled = new Date(view.getFullYear(), view.getMonth()+1, 1) > maxDate;
+    cal.innerHTML = ["Lu","Ma","Mi","Ju","Vi","Sá","Do"].map(d=>`<div class="dow">${d}</div>`).join("");
+    const first = (view.getDay() + 6) % 7;
+    for (let i=0;i<first;i++) cal.insertAdjacentHTML("beforeend","<span></span>");
+    const days = new Date(view.getFullYear(), view.getMonth()+1, 0).getDate();
+    for (let d=1; d<=days; d++){
+      const date = new Date(view.getFullYear(), view.getMonth(), d);
+      const b = document.createElement("button"); b.type="button"; b.textContent = d;
+      b.disabled = date < today || date > maxDate || date.getDay() === 0 || !slotsFor(date).length;
+      if (+date === +today) b.classList.add("today");
+      if (selDate && +date === +selDate) b.classList.add("sel");
+      b.onclick = () => { selDate = date; selTime = null; drawCal(); drawSlots(); updateChosen(); };
+      cal.appendChild(b);
+    }
+  }
+  function slotsFor(date){
+    const out = [], now = new Date();
+    for (let m = CONFIG.openHour*60; m + CONFIG.slotMinutes <= CONFIG.closeHour*60; m += CONFIG.slotMinutes){
+      const t = new Date(date); t.setMinutes(m);
+      if (t - now > 60*60*1000) out.push(m);
+    }
+    return out;
+  }
+  function drawSlots(){
+    const list = slotsFor(selDate);
+    slots.innerHTML = list.length ? "" : `<span class="slots-empty">No hay horarios para este día</span>`;
+    list.forEach(m => { const b = document.createElement("button"); b.type="button"; b.textContent = hh(m);
+      if (selTime === m) b.classList.add("sel");
+      b.onclick = () => { selTime = m; drawSlots(); updateChosen(); };
+      slots.appendChild(b); });
+  }
+  function updateChosen(){
+    chosen.innerHTML = selDate ? `<b>${longDate(selDate)}</b>${selTime!=null?` · <b>${hh(selTime)}</b>`:" · elige la hora"}` : "Elige un día y una hora en el calendario";
+  }
+  document.getElementById("prev").onclick = () => { view.setMonth(view.getMonth()-1); drawCal(); };
+  document.getElementById("next").onclick = () => { view.setMonth(view.getMonth()+1); drawCal(); };
+  drawCal();
+
+  document.getElementById("book-form").addEventListener("submit", e => {
+    e.preventDefault();
+    const msg = e.target.querySelector(".form-msg");
+    if (!selDate || selTime == null){ show(msg,"err","Por favor elige el día y la hora de tu cita en el calendario."); return; }
+    const data = Object.fromEntries(new FormData(e.target));
+    data["Fecha"] = longDate(selDate); data["Hora"] = hh(selTime);
+    data._subject = `✦ Nueva cita: ${data.Nombre} · ${data.Fecha} ${data.Hora}`;
+    send(e.target, data, "¡Gracias! Recibimos tu solicitud de cita ✦ Clau te confirmará por WhatsApp o correo muy pronto.", () => { selDate=null; selTime=null; drawCal(); slots.innerHTML='<span class="slots-empty">Primero elige un día ✦</span>'; updateChosen(); });
+  });
+}
+
+/* ============ CONTACTO ============ */
+document.getElementById("contact-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(e.target));
+  data._subject = `✦ Nuevo mensaje de ${data.Nombre} · Clau Beauty Studio`;
+  send(e.target, data, "¡Mensaje enviado! ✦ Clau te responderá muy pronto.");
+});
+
+function show(el, cls, text){ el.className = "form-msg " + cls; el.textContent = text; }
+async function send(form, data, okText, after){
+  const msg = form.querySelector(".form-msg"), btn = form.querySelector("button[type=submit]");
+  if (data._honey) return;
+  delete data._honey; data._template = "table"; data._captcha = "false";
+  btn.disabled = true; const old = btn.textContent; btn.textContent = "Enviando…";
+  try {
+    const r = await fetch(`https://formsubmit.co/ajax/${CONFIG.email}`, {method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"}, body: JSON.stringify(data)});
+    const j = await r.json().catch(()=>({}));
+    if (r.ok && String(j.success) === "true"){ show(msg,"ok",okText); form.reset(); after && after(); }
+    else throw new Error(j.message || "error");
+  } catch(err){
+    show(msg,"err",`No se pudo enviar en este momento. Escríbenos directamente a ${CONFIG.email}`);
+  } finally { btn.disabled = false; btn.textContent = old; }
+}
+
+/* Preseleccionar servicio al hacer clic en "Reservar" */
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-svc]"); if (!a) return;
+  const sel = document.getElementById("b-svc"); if (!sel) return;
+  const opt = [...sel.options].find(o => o.value === a.dataset.svc || o.value.startsWith(a.dataset.svc));
+  if (opt) sel.value = opt.value;
+});
+document.querySelectorAll("#menu a").forEach(a => a.onclick = () => document.getElementById("menu").classList.remove("open"));
+
+/* Animaciones al hacer scroll */
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target); } }), {threshold:.12});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

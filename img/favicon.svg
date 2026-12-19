@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&amp;family=Montserrat:wght@400&amp;display=swap');
+      .serif { font-family: 'Playfair Display', 'Bodoni MT', Didot, Georgia, serif; }
+      .sans  { font-family: 'Montserrat', 'Century Gothic', 'Segoe UI', sans-serif; }
+    </style>
+    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0"    stop-color="#9E5A63"/>
+      <stop offset="0.35" stop-color="#D9A08B"/>
+      <stop offset="0.55" stop-color="#F3CDBB"/>
+      <stop offset="0.8"  stop-color="#C7847A"/>
+      <stop offset="1"    stop-color="#A8646B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo nude -->
+  <rect width="500" height="500" fill="#F4E6DD"/>
+
+  <circle cx="250" cy="250" r="190" fill="none" stroke="url(#rg)" stroke-width="3"/>
+  <circle cx="250" cy="250" r="176" fill="none" stroke="url(#rg)" stroke-width="1"/>
+
+  <!-- Monograma C -->
+  <text x="240" y="290" text-anchor="middle" class="serif" font-style="italic"
+        font-size="230" fill="url(#rg)">C</text>
+
+  <!-- Ramita -->
+  <g fill="url(#rg)">
+    <path d="M268 316 Q322 296 336 226" fill="none" stroke="url(#rg)" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="314" cy="297" rx="15" ry="6"   transform="rotate(-20 314 297)"/>
+    <ellipse cx="296" cy="293" rx="13" ry="5.5" transform="rotate(-75 296 293)"/>
+    <ellipse cx="331" cy="270" rx="15" ry="6"   transform="rotate(-35 331 270)"/>
+    <ellipse cx="320" cy="259" rx="13" ry="5.5" transform="rotate(-95 320 259)"/>
+    <ellipse cx="339" cy="234" rx="12" ry="5.5" transform="rotate(-70 339 234)"/>
+  </g>
+
+  <!-- Destellos -->
+  <path fill="url(#rg)" d="M318 120 Q318 146 344 146 Q318 146 318 172 Q318 146 292 146 Q318 146 318 120 Z"/>
+  <path fill="url(#rg)" d="M354 170 Q354 181 365 181 Q354 181 354 192 Q354 181 343 181 Q354 181 354 170 Z"/>
+
+  <!-- Texto inferior -->
+  <text x="254" y="372" text-anchor="middle" class="sans" font-size="20"
+        letter-spacing="8" fill="#3A2A2C">CLAU BEAUTY</text>
+</svg>
